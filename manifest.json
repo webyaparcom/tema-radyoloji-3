@@ -1,7 +1,7 @@
 {
   "name": "Lumen Radyoloji",
   "short_name": "Lumen Radyol",
-  "description": "Lumen Radyoloji: Ankara Çankaya’da MR, tomografi, röntgen, ultrason, mamografi ve kemik yoğunluğu; rapor süresi, bekleme ve kalite kontrol sayılarını açıkça paylaşan görüntüleme merkezi. Demo site; içerik kurgusaldır.",
+  "description": "Lumen Radyoloji: Ankara Çankaya’da MR, tomografi, röntgen, ultrason, mamografi ve kemik yoğunluğu; rapor süresi, bekleme ve kalite kontrol sayılarını açıkça paylaşan görüntüleme merkezi.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

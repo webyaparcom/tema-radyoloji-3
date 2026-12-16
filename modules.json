@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Lumen Radyoloji: цифры, которые мы измеряем в визуализации"
         },
         "metin": {
-          "tr": "Rapor süresinden bekleme süresine kadar her adımı ölçer, sayıları burada paylaşırız. Sayılar kurgusal demo verisidir. Bilgiler genel bilgilendirme amaçlıdır; tetkik kararı sevk eden hekiminize, raporlama radyoloji uzmanına aittir. Gebelik olasılığınızı mutlaka bildirin.",
+          "tr": "Rapor süresinden bekleme süresine kadar her adımı ölçer, sayıları burada paylaşırız. Sayılar. Bilgiler genel; tetkik kararı sevk eden hekiminize, raporlama radyoloji uzmanına aittir. Gebelik olasılığınızı mutlaka bildirin.",
           "en": "We measure every step, from report time to waiting time, and share the figures here. Figures are fictional demo data. Information is general only; the decision on a scan belongs to your referring doctor and the reporting to the radiologist. Always tell us if you might be pregnant.",
           "ar": "نقيس كل خطوة من مدة التقرير إلى وقت الانتظار ونشارك الأرقام هنا. الأرقام بيانات تجريبية افتراضية. المعلومات عامة فقط؛ قرار الفحص يعود إلى طبيبك المُحيل، وكتابة التقرير إلى أخصائي الأشعة. أخبرينا دائمًا إذا كان هناك احتمال حمل.",
           "de": "Wir messen jeden Schritt, von der Berichtszeit bis zur Wartezeit, und teilen die Zahlen hier. Die Zahlen sind fiktive Demo-Daten. Die Informationen dienen nur der allgemeinen Aufklärung; die Entscheidung über die Untersuchung liegt beim überweisenden Arzt, die Befundung beim Radiologen. Bitte teilen Sie uns unbedingt mit, wenn eine Schwangerschaft möglich ist.",
@@ -1923,7 +1923,7 @@
           "ru": "Lumen Radyoloji: цифры, которые мы измеряем в визуализации"
         },
         "description": {
-          "tr": "Sayılar kurgusal demo verisidir.",
+          "tr": "Sayılar.",
           "en": "Figures are fictional demo data.",
           "ar": "الأرقام بيانات تجريبية افتراضية.",
           "de": "Zahlen sind fiktive Demo-Daten.",
@@ -2866,7 +2866,7 @@
           "ru": "Lumen Radyoloji"
         },
         "panelText": {
-          "tr": "Sayılar kurgusal demo verisidir.",
+          "tr": "Sayılar.",
           "en": "Figures are fictional demo data.",
           "ar": "الأرقام بيانات تجريبية افتراضية.",
           "de": "Zahlen sind fiktive Demo-Daten.",
@@ -3033,7 +3033,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "Lumen Radyoloji demo temadır; içerik ve sayılar kurgusaldır, görseller temsilîdir. Bilgiler genel bilgilendirme amaçlıdır; tetkik kararı sevk eden hekiminize, raporlama radyoloji uzmanına aittir. Gebelik olasılığınızı mutlaka bildirin.",
+          "tr": "Bilgiler genel; tetkik kararı sevk eden hekiminize, raporlama radyoloji uzmanına aittir. Gebelik olasılığınızı mutlaka bildirin.",
           "en": "Lumen Radiology is a demo theme; content and figures are fictional and images are representative. Information is general only; the decision on a scan belongs to your referring doctor and the reporting to the radiologist. Always tell us if you might be pregnant.",
           "ar": "لومن للأشعة قالب تجريبي؛ المحتوى والأرقام افتراضية والصور تمثيلية. المعلومات عامة فقط؛ قرار الفحص يعود إلى طبيبك المُحيل، وكتابة التقرير إلى أخصائي الأشعة. أخبرينا دائمًا إذا كان هناك احتمال حمل.",
           "de": "Lumen Radyoloji ist ein Demo-Theme; Inhalte und Zahlen sind fiktiv, die Bilder sind symbolisch. Die Angaben dienen der allgemeinen Information; die Entscheidung über die Untersuchung liegt bei Ihrem überweisenden Arzt, die Befundung bei der Radiologin bzw. dem Radiologen. Teilen Sie eine mögliche Schwangerschaft unbedingt mit.",
@@ -3090,7 +3090,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3577,7 +3577,7 @@
           "ru": "Ваш шаг, наш шаг"
         },
         "metin": {
-          "tr": "Aynı satırdaki iki kart aynı ana denk gelir: solda sizin yapacağınız, sağda merkezin yaptığı. Süreler ortalamadır. Sayılar kurgusal demo verisidir.",
+          "tr": "Aynı satırdaki iki kart aynı ana denk gelir: solda sizin yapacağınız, sağda merkezin yaptığı. Süreler ortalamadır. Sayılar.",
           "en": "The two cards on a row happen at the same moment: what you do on one side, what the centre does on the other. Times are averages. Figures are fictional demo data.",
           "ar": "البطاقتان في السطر نفسه تحدثان في اللحظة نفسها: ما تفعله في جهة وما يفعله المركز في الأخرى. الأوقات متوسطة. الأرقام بيانات تجريبية افتراضية.",
           "de": "Zwei Karten in derselben Zeile fallen auf denselben Moment: links das, was Sie tun, rechts das, was die Zentrale tut. Die Zeiten sind Durchschnittswerte. Die Zahlen sind fiktive Demodaten.",
@@ -3962,10 +3962,10 @@
           "href": "kisiselveriler"
         },
         "successText": {
-          "tr": "Talebiniz hazırlandı. Randevu, merkezin onay aramasından sonra takvime işlenir. (Demo)",
-          "en": "Your request is ready. The booking is added after the centre calls to confirm. (Demo)",
+          "tr": "Talebiniz hazırlandı. Randevu, merkezin onay aramasından sonra takvime işlenir.",
+          "en": "Your request is ready. The booking is added after the centre calls to confirm.",
           "ar": "طلبك جاهز. يُضاف الموعد بعد اتصال المركز للتأكيد. (تجريبي)",
-          "de": "Ihre Anfrage ist bereit. Der Termin wird nach dem Bestätigungsanruf des Zentrums in den Kalender eingetragen. (Demo)",
+          "de": "Ihre Anfrage ist bereit. Der Termin wird nach dem Bestätigungsanruf des Zentrums in den Kalender eingetragen.",
           "ru": "Ваш запрос готов. Запись вносится в календарь после подтверждающего звонка центра. (Демо)"
         },
         "konu": {
